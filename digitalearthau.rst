@@ -463,7 +463,7 @@ digitalearthau.paths module
 
    :raises InvalidDocException
 
-**digitalearthau.paths.get_product_work_directory(output_product: str, time=datetime.datetime(2020, 4, 2, 5, 29, 23, 845455), task_type='create')**
+**digitalearthau.paths.get_product_work_directory(output_product: str, time=datetime.datetime(2020, 4, 2, 5, 36, 15, 784477), task_type='create')**
 
    Get an NCI work directory for processing the given product.
 
