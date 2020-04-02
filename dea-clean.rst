@@ -35,8 +35,33 @@ reference is removed from the index.
 
    Print database queries.
 
--[ Commands ]-
 
-``archived``
+archived
+--------
 
-   Clean-up archived locations.
+Clean-up archived locations.
+
+Find any locations within the given folders that have been archived in the index.
+
+It will only trash locations that were archived more than min-trash-age-hours
+ago (default: 3 days).
+
+.. code-block:: shell
+
+   dea-clean archived [OPTIONS] [FILES]...
+
+-[ Options ]-
+
+``--min-trash-age-hours <min_trash_age_hours>``
+
+   Only trash locations that were archive at least this many hours ago.
+
+``--dry-run``
+
+   Don’t make any changes (ie. don’t trash anything)
+
+-[ Arguments ]-
+
+``FILES``
+
+   Optional argument(s)

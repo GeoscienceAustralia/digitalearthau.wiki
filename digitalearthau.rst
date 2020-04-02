@@ -6,36 +6,36 @@ digitalearthau package
 Subpackages
 ===========
 
-* `digitalearthau.harvest package <digitalearthau.harvest.rst>`_
-  * `Submodules <digitalearthau.harvest.rst#submodules>`_
-  * `digitalearthau.harvest.iso19115 module <digitalearthau.harvest.rst#module-digitalearthau.harvest.iso19115>`_
-  * `digitalearthau.harvest.test_iso19115 module <digitalearthau.harvest.rst#module-digitalearthau.harvest.test_iso19115>`_
-  * `Module contents <digitalearthau.harvest.rst#module-digitalearthau.harvest>`_
-* `digitalearthau.runners package <digitalearthau.runners.rst>`_
-  * `Submodules <digitalearthau.runners.rst#submodules>`_
-  * `digitalearthau.runners.celery_environment module <digitalearthau.runners.rst#module-digitalearthau.runners.celery_environment>`_
-  * `digitalearthau.runners.model module <digitalearthau.runners.rst#module-digitalearthau.runners.model>`_
-  * `digitalearthau.runners.util module <digitalearthau.runners.rst#module-digitalearthau.runners.util>`_
-  * `Module contents <digitalearthau.runners.rst#module-digitalearthau.runners>`_
-* `digitalearthau.submit package <digitalearthau.submit.rst>`_
-  * `Submodules <digitalearthau.submit.rst#submodules>`_
-  * `digitalearthau.submit.ingest module <digitalearthau.submit.rst#module-digitalearthau.submit.ingest>`_
-  * `digitalearthau.submit.ncmler module <digitalearthau.submit.rst#module-digitalearthau.submit.ncmler>`_
-  * `Module contents <digitalearthau.submit.rst#module-digitalearthau.submit>`_
-* `digitalearthau.sync package <digitalearthau.sync.rst>`_
-  * `Submodules <digitalearthau.sync.rst#submodules>`_
-  * `digitalearthau.sync.differences module <digitalearthau.sync.rst#module-digitalearthau.sync.differences>`_
-  * `digitalearthau.sync.fixes module <digitalearthau.sync.rst#module-digitalearthau.sync.fixes>`_
-  * `digitalearthau.sync.scan module <digitalearthau.sync.rst#module-digitalearthau.sync.scan>`_
-  * `digitalearthau.sync.submit_job module <digitalearthau.sync.rst#module-digitalearthau.sync.submit_job>`_
-  * `digitalearthau.sync.test_load_dump_mismatches module <digitalearthau.sync.rst#module-digitalearthau.sync.test_load_dump_mismatches>`_
-  * `digitalearthau.sync.validate module <digitalearthau.sync.rst#module-digitalearthau.sync.validate>`_
-  * `Module contents <digitalearthau.sync.rst#module-digitalearthau.sync>`_
-* `digitalearthau.testing package <digitalearthau.testing.rst>`_
-  * `Submodules <digitalearthau.testing.rst#submodules>`_
-  * `digitalearthau.testing.factories module <digitalearthau.testing.rst#module-digitalearthau.testing.factories>`_
-  * `digitalearthau.testing.plugin module <digitalearthau.testing.rst#module-digitalearthau.testing.plugin>`_
-  * `Module contents <digitalearthau.testing.rst#module-digitalearthau.testing>`_
+* `digitalearthau.harvest package <digitalearthau.harvest>`_
+  * `Submodules <digitalearthau.harvest#submodules>`_
+  * `digitalearthau.harvest.iso19115 module <digitalearthau.harvest#module-digitalearthau.harvest.iso19115>`_
+  * `digitalearthau.harvest.test_iso19115 module <digitalearthau.harvest#module-digitalearthau.harvest.test_iso19115>`_
+  * `Module contents <digitalearthau.harvest#module-digitalearthau.harvest>`_
+* `digitalearthau.runners package <digitalearthau.runners>`_
+  * `Submodules <digitalearthau.runners#submodules>`_
+  * `digitalearthau.runners.celery_environment module <digitalearthau.runners#module-digitalearthau.runners.celery_environment>`_
+  * `digitalearthau.runners.model module <digitalearthau.runners#module-digitalearthau.runners.model>`_
+  * `digitalearthau.runners.util module <digitalearthau.runners#module-digitalearthau.runners.util>`_
+  * `Module contents <digitalearthau.runners#module-digitalearthau.runners>`_
+* `digitalearthau.submit package <digitalearthau.submit>`_
+  * `Submodules <digitalearthau.submit#submodules>`_
+  * `digitalearthau.submit.ingest module <digitalearthau.submit#module-digitalearthau.submit.ingest>`_
+  * `digitalearthau.submit.ncmler module <digitalearthau.submit#module-digitalearthau.submit.ncmler>`_
+  * `Module contents <digitalearthau.submit#module-digitalearthau.submit>`_
+* `digitalearthau.sync package <digitalearthau.sync>`_
+  * `Submodules <digitalearthau.sync#submodules>`_
+  * `digitalearthau.sync.differences module <digitalearthau.sync#module-digitalearthau.sync.differences>`_
+  * `digitalearthau.sync.fixes module <digitalearthau.sync#module-digitalearthau.sync.fixes>`_
+  * `digitalearthau.sync.scan module <digitalearthau.sync#module-digitalearthau.sync.scan>`_
+  * `digitalearthau.sync.submit_job module <digitalearthau.sync#module-digitalearthau.sync.submit_job>`_
+  * `digitalearthau.sync.test_load_dump_mismatches module <digitalearthau.sync#module-digitalearthau.sync.test_load_dump_mismatches>`_
+  * `digitalearthau.sync.validate module <digitalearthau.sync#module-digitalearthau.sync.validate>`_
+  * `Module contents <digitalearthau.sync#module-digitalearthau.sync>`_
+* `digitalearthau.testing package <digitalearthau.testing>`_
+  * `Submodules <digitalearthau.testing#submodules>`_
+  * `digitalearthau.testing.factories module <digitalearthau.testing#module-digitalearthau.testing.factories>`_
+  * `digitalearthau.testing.plugin module <digitalearthau.testing#module-digitalearthau.testing.plugin>`_
+  * `Module contents <digitalearthau.testing#module-digitalearthau.testing>`_
 
 Submodules
 ==========
@@ -463,7 +463,7 @@ digitalearthau.paths module
 
    :raises InvalidDocException
 
-**digitalearthau.paths.get_product_work_directory(output_product: str, time=datetime.datetime(2020, 4, 2, 5, 39, 48, 921914), task_type='create')**
+**digitalearthau.paths.get_product_work_directory(output_product: str, time=datetime.datetime(2020, 4, 2, 21, 36, 35, 368618), task_type='create')**
 
    Get an NCI work directory for processing the given product.
 

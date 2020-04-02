@@ -49,16 +49,117 @@ As such, it is a three step process, with the second two happening automatically
 
    Show the version and exit.
 
--[ Commands ]-
 
-``generate``
+generate
+--------
 
-   Generate Tasks into file and Queue PBS job to…
+Generate Tasks into file and Queue PBS job to process them
 
-``run``
+.. code-block:: shell
 
-   Process all tasks in a task file
+   dea-stacker generate [OPTIONS]
 
-``submit``
+-[ Options ]-
 
-   Kick off two stage PBS job
+``--no-qsub``
+
+   Skip submitting qsub for next step
+
+``--task-desc <task_desc_file>``
+
+   Task environment description file  [required]
+
+``-v, --verbose``
+
+   Use multiple times for more verbosity
+
+``--log-queries``
+
+   Print database queries.
+
+
+run
+---
+
+Process all tasks in a task file
+
+.. code-block:: shell
+
+   dea-stacker run [OPTIONS]
+
+-[ Options ]-
+
+``--dry-run``
+
+   Check if output files already exist
+
+``--task-desc <task_desc_file>``
+
+   Task environment description file  [required]
+
+``--qsub <qsub>``
+
+   Launch via qsub, supply comma or new-line separated list of parameters. Try –qsub=help.
+
+``--workers-per-node <workers_per_node>``
+
+   For code that parallelizes over cores
+
+``--queue-size <queue_size>``
+
+   Overwrite defaults for queue size
+
+``--celery <celery>``
+
+   Use celery backend for parallel computation. Supply redis server address, or “pbs-launch” to launch redis server and workers when running under pbs.
+
+``--dask <dask>``
+
+   Use dask.distributed backend for parallel computation. Supply address of dask scheduler.
+
+``--parallel <parallel>``
+
+   Run locally in parallel
+
+``-C, --config, --config_file <config>``
+
+``-v, --verbose``
+
+   Use multiple times for more verbosity
+
+
+submit
+------
+
+Kick off two stage PBS job
+
+.. code-block:: shell
+
+   dea-stacker submit [OPTIONS]
+
+-[ Options ]-
+
+``-P, --project <project>``
+
+``-q, --queue <queue>``
+
+   :Options:         
+      normal|express
+
+``--year <time_range>``
+
+   Limit the process to a particular year
+
+``--no-qsub``
+
+   Skip submitting job
+
+``--app-config <app_config>``
+
+   App configuration file
+
+``-C, --config, --config_file <config>``
+
+``-v, --verbose``
+
+   Use multiple times for more verbosity
