@@ -397,10 +397,10 @@ digitalearthau.move module
 
    There are several types of Datasets we may want to move around.
 
-   1. A single file dataset. Eg. A >>*<<.nc file with an embedded *datasets* variable containing all metadata
+   1. A single file dataset. Eg. A ``*.nc`` file with an embedded ``datasets`` variable containing all metadata
 
    2. A directory dataset. Eg. Landsat scenes. A dataset is a directory containing multiple data files,
-       a >>*<<-metadata.yaml file, and potentially other files as well.
+       a ``*-metadata.yaml`` file, and potentially other files as well.
 
    3. A dataset is a metadata file which lives beside a data file.
 
@@ -463,7 +463,7 @@ digitalearthau.paths module
 
    :raises InvalidDocException
 
-**digitalearthau.paths.get_product_work_directory(output_product: str, time=datetime.datetime(2020, 4, 2, 5, 36, 15, 784477), task_type='create')**
+**digitalearthau.paths.get_product_work_directory(output_product: str, time=datetime.datetime(2020, 4, 2, 5, 39, 48, 921914), task_type='create')**
 
    Get an NCI work directory for processing the given product.
 
@@ -754,7 +754,7 @@ digitalearthau.qsub module
 
 **digitalearthau.qsub.self_launch_args(*args)**
 
-   Build tuple in the form (current_python, current_script, >>*<<args)
+   Build tuple in the form ``(current_python, current_script, *args)``
 
 **digitalearthau.qsub.with_qsub_runner()**
 
@@ -1071,7 +1071,7 @@ digitalearthau.utils module
 
 **digitalearthau.utils.wofs_fuser(dest, src)**
 
-   Fuse two WOfS water measurements represented as >>`<<ndarray`s.
+   Fuse two WOfS water measurements represented as *ndarray*
 
 
 Module contents
