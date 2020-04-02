@@ -179,7 +179,7 @@ that should contain the same set of datasets.
 digitalearthau.duplicates module
 ================================
 
-**digitalearthau.duplicates.get_dupes(index, unique_fields, product)**
+**digitalearthau.duplicates.get_dupes(index: datacube.index.index.Index, unique_fields: Iterable[datacube.model.fields.Field], product: datacube.model.DatasetType) -> Iterable[dict]**
 
 **digitalearthau.duplicates.parse_field_expression(md: datacube.model.MetadataType, expression: str)**
 
@@ -463,7 +463,7 @@ digitalearthau.paths module
 
    :raises InvalidDocException
 
-**digitalearthau.paths.get_product_work_directory(output_product: str, time=datetime.datetime(2020, 3, 5, 11, 16, 58, 859098), task_type='create')**
+**digitalearthau.paths.get_product_work_directory(output_product: str, time=datetime.datetime(2020, 4, 2, 5, 29, 23, 845455), task_type='create')**
 
    Get an NCI work directory for processing the given product.
 

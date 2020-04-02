@@ -60,8 +60,30 @@ Contents:
   * `digitalearthau.uiutil module <digitalearthau.rst#module-digitalearthau.uiutil>`_
   * `digitalearthau.utils module <digitalearthau.rst#module-digitalearthau.utils>`_
   * `Module contents <digitalearthau.rst#module-digitalearthau>`_
-* `Command Line Tools <cli.rst>`_
-  * `dea-coherence <cli.rst#dea-coherence>`_
+* `Clean <cli/clean.rst>`_
+  * `dea-clean <cli/clean.rst#dea-clean>`_
+* `Coherence <cli/coherence.rst>`_
+  * `dea-coherence <cli/coherence.rst#dea-coherence>`_
+* `Duplicates <cli/duplicates.rst>`_
+  * `dea-duplicates <cli/duplicates.rst#dea-duplicates>`_
+* `Harvest <cli/harvest.rst>`_
+  * `dea-harvest <cli/harvest.rst#dea-harvest>`_
+* `Move <cli/move.rst>`_
+  * `dea-move <cli/move.rst#dea-move>`_
+* `Stacker <cli/stacker.rst>`_
+  * `dea-stacker <cli/stacker.rst#dea-stacker>`_
+* `Submit-Ingest <cli/submit-ingest.rst>`_
+  * `dea-submit-ingest <cli/submit-ingest.rst#dea-submit-ingest>`_
+* `Submit-Ncmler <cli/submit-ncmler.rst>`_
+  * `dea-submit-ncmler <cli/submit-ncmler.rst#dea-submit-ncmler>`_
+* `Submit-Sync <cli/submit-sync.rst>`_
+  * `dea-submit-sync <cli/submit-sync.rst#dea-submit-sync>`_
+* `Sync <cli/sync.rst>`_
+  * `dea-sync <cli/sync.rst#dea-sync>`_
+* `System <cli/system.rst>`_
+  * `dea-system <cli/system.rst#dea-system>`_
+* `Test-Env <cli/test-env.rst>`_
+  * `dea-test-env <cli/test-env.rst#dea-test-env>`_
 
 Indices and tables
 ******************
